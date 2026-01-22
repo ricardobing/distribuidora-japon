@@ -1,36 +1,57 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Distribuidora Japón - Metrología de Alta Precisión
 
-## Getting Started
+Sitio web corporativo premium para una distribuidora de equipos de medición japoneses en México. Desarrollado con el stack tecnológico más moderno para garantizar performance, SEO y una experiencia de usuario excepcional.
 
-First, run the development server:
+## 🚀 Stack Tecnológico
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- **Framework**: [Next.js 14 (App Router)](https://nextjs.org/)
+- **Lenguaje**: [TypeScript](https://www.typescriptlang.org/)
+- **Estilos**: [Tailwind CSS](https://tailwindcss.com/)
+- **Componentes UI**: [shadcn/ui](https://ui.shadcn.com/)
+- **Iconos**: [Lucide React](https://lucide.dev/)
+- **Animaciones**: [Framer Motion](https://www.framer.com/motion/)
+- **Validación de Formularios**: [Zod](https://zod.dev/) & [React Hook Form](https://react-hook-form.com/)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## ✨ Características
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **Catálogo Dinámico**: Filtrado por categorías y búsqueda en tiempo real.
+- **Detalle de Producto**: Información técnica estructurada, aplicaciones y galería de imágenes.
+- **Diseño Premium**: Estética industrial inspirada en Mitutoyo con paleta de colores corporativa.
+- **SEO Optimizado**: Metadata dinámica, Open Graph tags y estructura semántica.
+- **Responsive**: Totalmente adaptado a dispositivos móviles, tablets y desktops.
+- **Vercel Ready**: Configuración optimizada para despliegue inmediato.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🛠️ Instalación y Uso
 
-## Learn More
+1. **Clonar el repositorio**
+2. **Instalar dependencias**:
+   ```bash
+   npm install
+   ```
+3. **Ejecutar en desarrollo**:
+   ```bash
+   npm run dev
+   ```
+4. **Construir para producción**:
+   ```bash
+   npm run build
+   ```
 
-To learn more about Next.js, take a look at the following resources:
+## 📦 Estructura del Proyecto
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- `/src/app`: Rutas del sitio (Home, Productos, Acerca de, Contacto).
+- `/src/components`: Componentes reutilizables y shadcn/ui.
+- `/src/lib`: Datos maestros y utilerías.
+- `/src/types`: Definiciones de interfaces TypeScript.
+- `/public`: Assets estáticos.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🚢 Despliegue en Vercel
 
-## Deploy on Vercel
+Este proyecto está configurado para un despliegue "Zero Config" en Vercel. 
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. Conecte su cuenta de GitHub a Vercel.
+2. Seleccione este repositorio.
+3. Haga clic en **Deploy**.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+*Desarrollado con precisión por Antigravity.*
